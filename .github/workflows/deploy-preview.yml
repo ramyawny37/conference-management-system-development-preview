@@ -23,10 +23,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     outputs:
+      approved: ${{ steps.validation_gate.outputs.approved }}
       platform_sha: ${{ steps.source_meta.outputs.platform_sha }}
 
     steps:
       - name: Require successful Reservations validation for exact Platform SHA
+        id: validation_gate
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
@@ -54,12 +56,19 @@ jobs:
           if ! jq -e --arg sha "$REQUESTED_SHA" \
             '[.workflow_runs[] | select(.head_sha == $sha and .status == "completed" and .conclusion == "success")] | length > 0' \
             <<<"$RUNS" >/dev/null; then
+            if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+              echo "No successful Reservations validation yet for Platform SHA $REQUESTED_SHA; scheduled poll will skip without publishing."
+              echo "approved=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
             echo "No successful Reservations validation found for Platform SHA $REQUESTED_SHA"
             exit 1
           fi
+          echo "approved=true" >> "$GITHUB_OUTPUT"
           echo "Approved validated Platform develop SHA: $REQUESTED_SHA"
 
       - name: Checkout Platform Development source
+        if: steps.validation_gate.outputs.approved == 'true'
         uses: actions/checkout@v4
         with:
           repository: ramyawny37/conference-management-system-v1
@@ -69,6 +78,7 @@ jobs:
 
       # Full precached runtime syntax validation
       - name: Capture and verify source provenance
+        if: steps.validation_gate.outputs.approved == 'true'
         id: source_meta
         shell: bash
         env:
@@ -100,10 +110,12 @@ jobs:
           echo "reservations_css_sha256=$CSS_SHA" >> "$GITHUB_OUTPUT"
 
       - name: Install validation dependencies
+        if: steps.validation_gate.outputs.approved == 'true'
         working-directory: source/platform
         run: npm ci --ignore-scripts
 
       - name: Start local PostgreSQL for validation
+        if: steps.validation_gate.outputs.approved == 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -118,6 +130,7 @@ jobs:
           sudo -u postgres psql -v ON_ERROR_STOP=1 -d postgres -c "ALTER ROLE postgres PASSWORD 'preview_validation_only';"
 
       - name: Validate Development preview contracts
+        if: steps.validation_gate.outputs.approved == 'true'
         working-directory: source/platform
         env:
           PGHOST: 127.0.0.1
@@ -128,6 +141,7 @@ jobs:
 
       # Validate authorized cloud startup without legacy local-entry assumptions.
       - name: Validate canonical conference opening before publish
+        if: steps.validation_gate.outputs.approved == 'true'
         working-directory: source/platform
         shell: bash
         run: |
@@ -137,6 +151,7 @@ jobs:
           node --test tests/discovered-conference-open-service.test.js tests/platform-resource-lease-client.test.js tests/startup-canonical-discovery-view.test.js
 
       - name: Prepare isolated preview artifact
+        if: steps.validation_gate.outputs.approved == 'true'
         shell: bash
         env:
           PLATFORM_SOURCE_SHA: ${{ steps.source_meta.outputs.platform_sha }}
@@ -180,6 +195,7 @@ jobs:
           NODE
 
       - name: Generate Development Supabase public config
+        if: steps.validation_gate.outputs.approved == 'true'
         env:
           SUPABASE_URL_DEV: ${{ secrets.SUPABASE_URL_DEV }}
           SUPABASE_ANON_KEY_DEV: ${{ secrets.SUPABASE_ANON_KEY_DEV }}
@@ -204,6 +220,7 @@ jobs:
           NODE
 
       - name: Fail-closed preview artifact guard
+        if: steps.validation_gate.outputs.approved == 'true'
         shell: bash
         env:
           RESERVATIONS_JS_SHA256: ${{ steps.source_meta.outputs.reservations_js_sha256 }}
@@ -230,15 +247,18 @@ jobs:
           node --check site/service-worker.js
 
       - name: Configure Pages
+        if: steps.validation_gate.outputs.approved == 'true'
         uses: actions/configure-pages@v5
 
       - name: Upload preview artifact
+        if: steps.validation_gate.outputs.approved == 'true'
         uses: actions/upload-pages-artifact@v4
         with:
           path: site
 
   deploy:
     needs: build
+    if: needs.build.outputs.approved == 'true'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
