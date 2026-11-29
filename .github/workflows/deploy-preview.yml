@@ -19,6 +19,8 @@ permissions:
   pages: write
   id-token: write
 
+# Start a fresh workflow run for each publish. Re-running only the build job can
+# leave multiple github-pages artifacts in one run, which deploy-pages rejects.
 concurrency:
   group: development-preview-pages
   cancel-in-progress: true
