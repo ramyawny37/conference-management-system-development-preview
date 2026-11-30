@@ -1,6 +1,6 @@
 name: Deploy development preview
 # Preview trigger: publish latest validated Platform develop exact head after exact-SHA communication validation
-# Publish check requested after validated Platform develop integration 96c17227979b447f114f7ce5b0002faff0d92f1d.
+# Publish check requested after validated Platform develop integration 99c22a9e5ce6b0b57dc14afbcf9e2bd80e2087dc.
 
 on:
   push:
