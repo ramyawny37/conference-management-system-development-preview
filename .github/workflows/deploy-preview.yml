@@ -12,7 +12,7 @@ on:
         required: false
         type: string
   schedule:
-    - cron: '*/5 * * * *' # poll latest exact-SHA validated Platform develop
+    - cron: '*/5 * * * *' # poll latest exact-SHA validated Platform develop; push on this workflow also forces an immediate publish check
 
 permissions:
   contents: read
