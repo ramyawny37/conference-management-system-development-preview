@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: publish latest validated Platform develop exact head after business communication staging
+# Preview trigger: publish latest validated Platform develop exact head after exact-SHA communication validation
 
 on:
   push:
