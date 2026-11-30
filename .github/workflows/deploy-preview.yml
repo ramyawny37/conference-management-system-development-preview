@@ -1,4 +1,5 @@
 name: Deploy development preview
+# Preview trigger: publish latest validated Platform develop exact head
 
 on:
   push:
