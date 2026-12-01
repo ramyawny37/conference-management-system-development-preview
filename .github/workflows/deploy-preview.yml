@@ -1,6 +1,6 @@
 name: Deploy development preview
-# Preview trigger: publish latest validated Platform develop exact head after manual invitation gateway parity closure
-# Publish check requested after validated Platform develop successor 990d2db01aba15ba9ef82ec52ca3fa1fd2d94b63.
+# Preview trigger: publish latest validated Platform develop exact head after localized invitation phone input closure
+# Publish check requested after validated Platform develop successor b32ff36fadb019a3f30afb309e11d3d38d76180a.
 
 on:
   push:
