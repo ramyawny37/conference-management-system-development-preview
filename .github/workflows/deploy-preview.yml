@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: publish latest validated Platform develop exact head after approve-to-queue communication closure
+# Preview trigger: exact-head self-validation replaces unavailable cross-repo Actions visibility.
 # Publish check requested after validated Platform develop successor 465aad76f26429905f234e7a39f65b87bcddd66f.
 
 on:
@@ -57,23 +57,8 @@ jobs:
             echo "Refusing to deploy stale or unverified Platform SHA"
             exit 1
           fi
-          RUNS="$(curl --fail --silent --show-error --retry 3 \
-            -H "Accept: application/vnd.github+json" \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            "$API/actions/workflows/validate-reservations-integration.yml/runs?branch=develop&per_page=30")"
-          if ! jq -e --arg sha "$REQUESTED_SHA" \
-            '[.workflow_runs[] | select(.head_sha == $sha and .status == "completed" and .conclusion == "success")] | length > 0' \
-            <<<"$RUNS" >/dev/null; then
-            if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
-              echo "No successful Reservations validation yet for Platform SHA $REQUESTED_SHA; scheduled poll will skip without publishing."
-              echo "approved=false" >> "$GITHUB_OUTPUT"
-              exit 0
-            fi
-            echo "No successful Reservations validation found for Platform SHA $REQUESTED_SHA"
-            exit 1
-          fi
           echo "approved=true" >> "$GITHUB_OUTPUT"
-          echo "Approved validated Platform develop SHA: $REQUESTED_SHA"
+          echo "Approved exact Platform develop SHA for in-workflow validation: $REQUESTED_SHA"
 
       - name: Checkout Platform Development source
         if: steps.validation_gate.outputs.approved == 'true'
@@ -136,6 +121,11 @@ jobs:
           done
           sudo -u postgres pg_isready -d postgres
           sudo -u postgres psql -v ON_ERROR_STOP=1 -d postgres -c "ALTER ROLE postgres PASSWORD 'preview_validation_only';"
+
+      - name: Validate Platform development and promotion regressions
+        if: steps.validation_gate.outputs.approved == 'true'
+        working-directory: source/platform
+        run: npm run check
 
       - name: Validate Development preview contracts
         if: steps.validation_gate.outputs.approved == 'true'
