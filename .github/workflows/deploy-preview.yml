@@ -1,6 +1,6 @@
 name: Deploy development preview
 # Preview trigger: publish latest validated Platform develop exact head after approve-to-queue communication closure
-# Publish check requested after validated Platform develop successor 828fe8bb90753b80b4820351ca4e383515297bdf.
+# Publish check requested after validated Platform develop successor 465aad76f26429905f234e7a39f65b87bcddd66f.
 
 on:
   push:
