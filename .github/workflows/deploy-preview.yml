@@ -67,7 +67,7 @@ jobs:
           repository: ramyawny37/conference-management-system-v1
           ref: ${{ inputs.platform_sha || 'develop' }}
           path: source/platform
-          fetch-depth: 1
+          fetch-depth: 0
 
       # Full precached runtime syntax validation
       - name: Capture and verify source provenance
@@ -125,6 +125,11 @@ jobs:
       - name: Validate Platform development and promotion regressions
         if: steps.validation_gate.outputs.approved == 'true'
         working-directory: source/platform
+        env:
+          PGHOST: 127.0.0.1
+          PGPORT: '5432'
+          PGUSER: postgres
+          PGPASSWORD: preview_validation_only
         run: npm run check
 
       - name: Validate Development preview contracts
