@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: exact-head validation for explicit Production marker routing and Gupshup template parameter mapping.
+# Preview trigger: validated invitation location restoration on Platform develop 5e78d8624a6c7ede6a2a9a14fd8f2d0e2bb78198.
 # Publish check requested after validated Platform develop successor c2d316627c0d3eb06c431e104ec0372b237d6c06.
 
 on:
