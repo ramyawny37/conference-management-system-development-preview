@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: publish the fully validated Platform develop source 9c3006f4dc0e5f814fd94b175d83a6f11fc439ea.
+# Preview trigger: publish the fully validated Platform develop source 33cd0f9527854da08eb3fe6786ecd40de76e708a.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
