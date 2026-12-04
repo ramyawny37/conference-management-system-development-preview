@@ -175,7 +175,9 @@ jobs:
             --exclude='/tests/' \
             --exclude='/tools/' \
             --exclude='/package.json' \
-            --exclude='/package-lock.json'
+            --exclude='/package-lock.json' \
+            --exclude='/PROJECT_CURRENT_STATE.md' \
+            --exclude='/WORK_LOG.md'
           node <<'NODE'
           const fs = require('fs');
           const sources = {
