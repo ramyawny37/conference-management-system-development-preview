@@ -274,3 +274,5 @@ jobs:
       - name: Deploy preview
         id: deployment
         uses: actions/deploy-pages@v4
+
+# exact-head publish requested 2026-12-05 for Platform 8e869f3
