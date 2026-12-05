@@ -275,4 +275,4 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-# exact-head publish requested 2026-12-05 for fully validated Platform develop 351e586d0ae9e99997523bcb819c41c8a9b365b8
+# exact-head publish requested 2026-12-05 for fully validated Platform develop 8c2dce8363c40ddb16d8bd470c5039c8232e749a
