@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: publish the fully validated exact current Platform develop SHA after Reservations artifact integration.
+# Preview trigger: publish the fully validated exact current Platform develop SHA after Reservations integration and 3.6.2 promotion-readiness gates.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
