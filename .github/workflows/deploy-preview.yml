@@ -121,15 +121,11 @@ jobs:
           done
           sudo -u postgres pg_isready -d postgres
           sudo -u postgres psql -v ON_ERROR_STOP=1 -d postgres -c "ALTER ROLE postgres PASSWORD 'preview_validation_only';"
-          sudo -u postgres psql -v ON_ERROR_STOP=1 -d postgres <<'SQL'
-          DO $
-          BEGIN
-            IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'anon') THEN CREATE ROLE anon NOLOGIN; END IF;
-            IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'authenticated') THEN CREATE ROLE authenticated NOLOGIN; END IF;
-            IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'service_role') THEN CREATE ROLE service_role NOLOGIN; END IF;
-          END
-          $;
-          SQL
+          for role_name in anon authenticated service_role; do
+            if ! sudo -u postgres psql -v ON_ERROR_STOP=1 -d postgres -tAc "SELECT 1 FROM pg_roles WHERE rolname = '$role_name'" | grep -qx 1; then
+              sudo -u postgres psql -v ON_ERROR_STOP=1 -d postgres -c "CREATE ROLE $role_name NOLOGIN;"
+            fi
+          done
 
       - name: Validate Platform development and promotion regressions
         if: steps.validation_gate.outputs.approved == 'true'
