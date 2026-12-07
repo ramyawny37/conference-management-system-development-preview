@@ -295,3 +295,5 @@ jobs:
 # exact-head publish requested 2026-12-07 unread registration inbox and synchronized bell read Platform develop 1b9f1ad2afa75a0e7e3dac63db958a5f3dccc7c1
 
 # exact-head publish requested 2026-12-07 submission-only unread inbox and decision notification sync Platform develop 95203b766a0f2d6628fe6d7fdc7e8b23f2345b7e
+
+# exact-head publish requested 2026-12-07 bounded unread registration list fix Platform develop 4a771836bd37cd83bad08a34ffede3dcbe6981f3
