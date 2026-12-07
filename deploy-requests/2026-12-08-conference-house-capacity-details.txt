@@ -1,0 +1,4 @@
+Development Preview deployment request
+Platform develop source SHA: c86f991c3f7284ef8504a7d677667f5eddf34d2e
+Reason: Conference houses floor bed totals, visible room notes, compact exposed room edit/delete actions, and house bed total
+This request file is excluded from published site.
