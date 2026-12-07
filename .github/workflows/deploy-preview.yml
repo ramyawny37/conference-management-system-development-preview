@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: publish the fully validated exact current Platform develop SHA after Reservations integration and 3.6.2 promotion-readiness gates.
+# Preview trigger: registration existing-person comparison + service-sector review; exact Platform develop SHA fcc0db06eecf0dc8f81601aff44df24dbca1612a.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
