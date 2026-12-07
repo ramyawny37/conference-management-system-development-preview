@@ -275,4 +275,4 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-# exact-head publish requested 2026-12-07 for fully validated Platform develop bacb53316954303bc29a10e89536fd110ff5f2f8 after canonical family-root, family finance, request tracking, accommodation and payment-recipient integration
+# exact-head publish requested 2026-12-07 for fully validated Platform develop b2c3e3128c1cb0cba8d41cfe10ef8d7e0f672f15 after canonical notification resource-read inbox integration
