@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: finish-procedures live-search + accommodation actions; exact Platform develop SHA a3e2c28db21caff27c1017dee3151e414a2b8d2c.
+# Preview trigger: finish-procedures live-search + accommodation actions (Supabase-role parity); exact Platform develop SHA a3e2c28db21caff27c1017dee3151e414a2b8d2c.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
