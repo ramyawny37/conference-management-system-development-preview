@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: reception console; exact Platform develop SHA be0e5f2eb2c1483e67192d33b3d487ebd5ca7be2.
+# Preview trigger: reception command center; exact Platform develop SHA e03fd60d04ec9f999909565f393ea5e422318a4f.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
