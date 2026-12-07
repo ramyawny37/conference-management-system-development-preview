@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: complete operational actions including participant notes; exact Platform develop SHA 6390160ec9d6ace9dc8933de262dfac7233113c2.
+# Preview trigger: full operational module access; exact Platform develop SHA f5a99906be5657e261c725b8fe80a233043fc4d8.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
