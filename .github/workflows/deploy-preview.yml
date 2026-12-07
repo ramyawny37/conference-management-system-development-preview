@@ -275,4 +275,4 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-# exact-head publish requested 2026-12-07 for fully validated Platform develop 54f5656938cb4d19025a3e12019caa3373ad165e after 130472 manual-only retry and batched Gupshup webhook receipt fix
+# exact-head publish requested 2026-12-07 for fully validated Platform develop bacb53316954303bc29a10e89536fd110ff5f2f8 after canonical family-root, family finance, request tracking, accommodation and payment-recipient integration
