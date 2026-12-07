@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: finish-procedures executable action workspace; exact Platform develop SHA 15c1106241fa137a41203f5691069cc4d424e58c.
+# Preview trigger: canonical operations workspace cleanup; exact Platform develop SHA 0178601dc2b5bd4e48e555840412cb0731c21a2b.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
