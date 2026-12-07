@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: registration existing-person comparison + service-sector review; exact Platform develop SHA fcc0db06eecf0dc8f81601aff44df24dbca1612a.
+# Preview trigger: finish-procedures action workspace; exact Platform develop SHA 074ebf11cccc9a1dc4cb24b729dc7e96bf7d9552.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
