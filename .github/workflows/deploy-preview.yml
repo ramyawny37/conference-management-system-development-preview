@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: always-visible room accommodation note + structural occupant cards; exact Platform develop SHA 098c08401504ade920158273ca983c8a8d5ecd48.
+# Preview trigger: identity-first adaptive accommodation room rows; exact Platform develop SHA 8cf411c5266e0a111a1a28d29299e75ada335ff3.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
