@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: final cleaned room operations redesign; exact Platform develop SHA 545c61af3fe1411aa3519abb43298f06c1ca95e4.
+# Preview trigger: enriched room command center and canonical close path; exact Platform develop SHA e2604152ed15b162d32fbed89c2308e19932bfc0.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
