@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: readable balanced accommodation family tiles; exact Platform develop SHA c70a070a4ceb54063a6b66507af4772338fe0898.
+# Preview trigger: fixed RTL room-card spacing; exact Platform develop SHA 5ab63cdc9e5b3990af96b10002e175a6198d6ac2.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
