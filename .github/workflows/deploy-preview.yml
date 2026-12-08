@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: canonical family role correction editor and member identity; exact Platform develop SHA be05df7265e80e046d2742987c5eba3a6b8dbef5.
+# Preview trigger: Reservations unified persistent search and collapsible filters; exact Platform develop SHA b4e8c251591e719df178344ea4946cf1f3ae9867.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
