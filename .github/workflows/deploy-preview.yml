@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: stable room viewport shell + complete filter dismissal; exact Platform develop SHA e42a1677577cefb6892a4ea3c3b02a9a3488da7f.
+# Preview trigger: always-visible room accommodation note + structural occupant cards; exact Platform develop SHA 098c08401504ade920158273ca983c8a8d5ecd48.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
