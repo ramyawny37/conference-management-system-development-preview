@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: clean rebuilt accommodation room editor; exact Platform develop SHA 40a0f2a159b36ff428192042b495054903e38ba5.
+# Preview trigger: compact shared-pattern room editor; exact Platform develop SHA 1a3362f49990aa9b3dc336ff4e2abbb20598b846.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
