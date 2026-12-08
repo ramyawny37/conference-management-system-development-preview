@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: collapse empty accommodation grid tracks; exact Platform develop SHA 6d7ebbee50d39251c59cc78d61e62784022435c1.
+# Preview trigger: dedicated accommodation room-grid ownership; exact Platform develop SHA 1e176d8a6dc0d4c915c5a8dae0e23f27175bfd3a.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
