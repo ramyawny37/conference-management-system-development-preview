@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: dedicated accommodation room-grid ownership; exact Platform develop SHA 1e176d8a6dc0d4c915c5a8dae0e23f27175bfd3a.
+# Preview trigger: accommodation room command-center blueprint; exact Platform develop SHA 7f23f597c2e8e0ffe8074e20a1512354d0125708.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
