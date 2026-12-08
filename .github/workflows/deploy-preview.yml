@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: compact room editor plus canonical phone-search Reservations artifact; exact Platform develop SHA c569c8627aa97743df9c006c3278e6b1ff2d732e.
+# Preview trigger: canonical family role correction editor and member identity; exact Platform develop SHA be05df7265e80e046d2742987c5eba3a6b8dbef5.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
