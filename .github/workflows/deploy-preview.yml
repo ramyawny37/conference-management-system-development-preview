@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: right-anchored fixed-gap accommodation cards; exact Platform develop SHA 7b398c335b491f0bc13e10558d814f364e675693.
+# Preview trigger: collapse empty accommodation grid tracks; exact Platform develop SHA 6d7ebbee50d39251c59cc78d61e62784022435c1.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
