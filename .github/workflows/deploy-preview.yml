@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: conference house runtime cache correction; exact Platform develop SHA f4f4b9bfd70392a9726bec351ce470f757ae577a.
+# Preview trigger: room operations card and command center redesign; exact Platform develop SHA a66bcdadd9f458570029e359660dac07000b0b89.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
