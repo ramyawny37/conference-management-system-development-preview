@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: accommodation room person picker containment fix; exact Platform develop SHA b02217d7d2a80056e46c30dac71bf4147fec42d5.
+# Preview trigger: accommodation room editor viewport stabilization; exact Platform develop SHA 59311b933b9d7ec6df6d8658018d64c70117c13c.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
