@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: Reservations unified persistent search and collapsible filters; exact Platform develop SHA b4e8c251591e719df178344ea4946cf1f3ae9867.
+# Preview trigger: corrected family projection actor and proven clean bootstrap; exact Platform develop SHA 0e070512da3cf6cedb19d5b2b750163c9d78cd83.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
