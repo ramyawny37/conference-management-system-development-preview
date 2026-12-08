@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: compact equal room cards and flat multi-select filters; exact Platform develop SHA 21a9a08433affe46057f40f67eb6bc533ed005c6.
+# Preview trigger: single compact room row owner; exact Platform develop SHA a657d58f6dd3e755202f83070ac66f7ee97add87.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
