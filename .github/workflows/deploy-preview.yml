@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: compact accommodation room cards; exact Platform develop SHA c3502c5688b4a294c5a64ee0db0a885b310c1247.
+# Preview trigger: repaired compact accommodation occupant grid owner; exact Platform develop SHA 720d74d2c4e68fc1289ec838a77039a3122f88b9.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
