@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: enriched room command center and canonical close path; exact Platform develop SHA e2604152ed15b162d32fbed89c2308e19932bfc0.
+# Preview trigger: compact equal room cards and flat multi-select filters; exact Platform develop SHA 21a9a08433affe46057f40f67eb6bc533ed005c6.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
