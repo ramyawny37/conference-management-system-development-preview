@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: fixed RTL room-card spacing; exact Platform develop SHA 5ab63cdc9e5b3990af96b10002e175a6198d6ac2.
+# Preview trigger: right-anchored fixed-gap accommodation cards; exact Platform develop SHA 7b398c335b491f0bc13e10558d814f364e675693.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
