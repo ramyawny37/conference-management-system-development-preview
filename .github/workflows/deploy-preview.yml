@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: identity-first adaptive accommodation room rows; exact Platform develop SHA 8cf411c5266e0a111a1a28d29299e75ada335ff3.
+# Preview trigger: clean rebuilt accommodation room editor; exact Platform develop SHA 40a0f2a159b36ff428192042b495054903e38ba5.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
