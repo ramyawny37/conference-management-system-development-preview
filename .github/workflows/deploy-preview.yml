@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: single compact room row owner; exact Platform develop SHA a657d58f6dd3e755202f83070ac66f7ee97add87.
+# Preview trigger: proven canonical clean bootstrap; exact Platform develop SHA 197d39b82c3560323ffd6eb77c380140a68b82fe.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
