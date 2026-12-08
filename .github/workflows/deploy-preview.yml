@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: accommodation room editor viewport stabilization; exact Platform develop SHA 59311b933b9d7ec6df6d8658018d64c70117c13c.
+# Preview trigger: validated accommodation room editor viewport + guard fix; exact Platform develop SHA 1dad74cfd83bd1f39a6662143e5a09948d8de135.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
@@ -280,50 +280,4 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-# exact-head publish requested 2026-12-07 for fully validated Platform develop b2c3e3128c1cb0cba8d41cfe10ef8d7e0f672f15 after canonical notification resource-read inbox integration
-
-# exact-head publish requested 2026-12-07 for validated UI/family/registration fixes Platform develop 15eeb8c7c2595694545f80d18739a74396be78f4
-
-# exact-head publish requested 2026-12-07 for validated mobile accommodation and participant interaction fixes Platform develop 42051f281dfaaabd0448eb02c3f69e4991e3c3ee
-
-# exact-head publish requested 2026-12-07 family-aware accommodation and mobile participant details Platform develop 3b7280075ee947af35d394445b41b43050db99f0
-
-
-# exact-head publish requested 2026-12-07 for fully validated canonical Reservations family relationship integration Platform develop cbd8de35593fe5c58c9f48b461a5eabb0c70c385
-
-# exact-head publish requested 2026-12-07 for canonical accommodation family filter and relationship UI Platform develop c649d27cf1a0327c1668500cfe66b41c810b2caf
-
-# exact-head publish requested 2026-12-07 for family projection and unified accommodation category filter Platform develop ed870c2e4749c12cbff5f8b7f085806436cfadf8
-
-# exact-head publish requested 2026-12-07 accommodation family helper collision fix Platform develop 561ffa0d8c5a4686f93f0729a03055c358357ee4
-
-# exact-head publish requested 2026-12-07 unread registration inbox and synchronized bell read Platform develop 1b9f1ad2afa75a0e7e3dac63db958a5f3dccc7c1
-
-# exact-head publish requested 2026-12-07 submission-only unread inbox and decision notification sync Platform develop 95203b766a0f2d6628fe6d7fdc7e8b23f2345b7e
-
-# exact-head publish requested 2026-12-07 bounded unread registration list fix Platform develop 4a771836bd37cd83bad08a34ffede3dcbe6981f3
-
-# exact-head publish requested 2026-12-07 registration decision consumes unread Platform develop e6d80570eb6e6c947dbff37efbf90f8515384106
-# exact-head publish requested 2026-12-07 for Reception Command Center Platform develop d90f81d1a4eccfc9a15c9b10c52b0c3d55c802a9
-
-# exact-head publish requested 2026-12-07 for validated Reception Operations Platform develop ccb37cfec57da819495b453425b2f566436440e9
-
-# exact-head publish requested 2026-12-07 for independent Reception Action Board Platform develop 755964ace07cdfedf06e5b57506fecbe70c59d0d
-
-# exact-head publish requested 2026-12-07 for canonical Reception Dashboard Platform develop d7df743709da80ce36ead74c6207635c1c625116
-
-# exact-head publish requested 2026-12-07 for guided Reception flow Platform develop c0642cc5e94c5876de785871be1a0c1c5cadaa81
-
-# exact-head publish requested 2026-12-07 for reception search and auto-flow Platform develop f026cf78732762c01d37a9692485f8940bc6abc5
-
-# exact-head publish requested 2026-12-07 for in-place Reception actions Platform develop 2675c395ecb68f777fe3be91cd91423ffdb04726
-
-# exact-head publish requested 2026-12-07 for fast reception background-persistence flow Platform develop 2261777ede8fd1ce09c431a12ffa08800357174d
-
-# exact-head publish requested 2026-12-07 for completed reception review closure Platform develop d651882673d40149b043cc72bd78ed565f30c7cc
-
-# exact-head publish requested 2026-12-07 for reception focus/close/density Platform develop 74fa20ce03c18c2d7db2c52349aae5c50105401b
-
-# exact-head publish requested 2026-12-07 for reception search clear Platform develop e084734fbca629a4de1940e761a7c0e5eb52307d
-
-# exact-head publish requested 2026-12-07 for module permission revoke-all Platform develop f21e010b7c20233fdb9db3455ed3876b995142d4
+# exact-head publish requested 2026-12-08 for fully validated accommodation room editor Platform develop 1dad74cfd83bd1f39a6662143e5a09948d8de135
