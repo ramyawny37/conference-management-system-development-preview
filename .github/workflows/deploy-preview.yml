@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: proven canonical clean bootstrap; exact Platform develop SHA 197d39b82c3560323ffd6eb77c380140a68b82fe.
+# Preview trigger: compact accommodation room cards; exact Platform develop SHA c3502c5688b4a294c5a64ee0db0a885b310c1247.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
