@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: room operations card and command center redesign; exact Platform develop SHA a66bcdadd9f458570029e359660dac07000b0b89.
+# Preview trigger: cleaned room operations redesign; exact Platform develop SHA 67ad477924f3eb1c2464fb12c94bc5fc1e484d0c.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
