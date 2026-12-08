@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: accommodation room command-center blueprint; exact Platform develop SHA 7f23f597c2e8e0ffe8074e20a1512354d0125708.
+# Preview trigger: accommodation command-center visual refinement; exact Platform develop SHA 15e70794839cd1175b33b149dfd0c14b24d06757.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
