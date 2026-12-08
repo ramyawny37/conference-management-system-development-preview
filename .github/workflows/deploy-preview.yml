@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: validated accommodation room editor viewport + guard fix; exact Platform develop SHA 1dad74cfd83bd1f39a6662143e5a09948d8de135.
+# Preview trigger: validated intrinsic room viewport; exact Platform develop SHA 32bb5bf6379917c50a70bc3124874271527e17b8.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
@@ -280,4 +280,4 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-# exact-head publish requested 2026-12-08 for fully validated accommodation room editor Platform develop 1dad74cfd83bd1f39a6662143e5a09948d8de135
+# exact-head publish requested 2026-12-08 for validated intrinsic room viewport Platform develop 32bb5bf6379917c50a70bc3124874271527e17b8
