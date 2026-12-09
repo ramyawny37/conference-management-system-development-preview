@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: customer communication scope + billing capture; exact Platform develop SHA dcc1d463897483fe22d49285647141d09c571ded.
+# Preview trigger: customer conversation intent snapshot fix; exact Platform develop SHA 53e45c960abfbf17c057e4defa37b715162754cb.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
