@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: event and unassigned communication inboxes; exact Platform develop SHA 827c993e1d333dd8d19f9cb00b41f930b3fd0345.
+# Preview trigger: backfilled successful WhatsApp conversation history; exact Platform develop SHA b80c4cfca8414130a67455189e92bbb6087bbcdb.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
