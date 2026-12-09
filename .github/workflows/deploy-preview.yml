@@ -1,5 +1,5 @@
 name: Deploy development preview
-# Preview trigger: legacy participant customer conversation fix; exact Platform develop SHA 93054eccef2e4691bae9c56d5249bdc8ef77171a.
+# Preview trigger: canonical customer conversation phone matcher; exact Platform develop SHA 2e211f4c40e9bb4747fd8d5f7543fb72247462fd.
 # Exact Platform SHA is re-checked against current develop and all preview guards before Pages deployment.
 
 on:
